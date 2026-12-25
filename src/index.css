@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Pacifico&display=swap');
+@import "tailwindcss";
+
+*{
+    box-sizing: border-box;
+    padding : 0;
+    margin : 0;
+    font-family: 'Outfit',sans-serif !important;
+}
+
+
+/* Hide scrollbar in all browsers */
+html,
+body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Old Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
