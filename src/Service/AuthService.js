@@ -2,7 +2,7 @@ import axios from "axios";
 
 export const adminLogin = async (data) => {
   return await axios.post(
-    "https://retail-billing-software-backend.onrender.com/auth/logins",
+    "https://retail-billing-software-backend.onrender.com/auth/login",
     data
   );
 };
@@ -10,7 +10,7 @@ export const adminLogin = async (data) => {
 export const sign_up = async (userData) => {
   try {
     const response = await axios.post(
-      "https://retail-billing-software-backend.onrender.com/auth/signups",
+      "https://retail-billing-software-backend.onrender.com/auth/signup",
       userData
     );
 
