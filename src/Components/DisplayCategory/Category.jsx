@@ -12,7 +12,7 @@ const Category = ({ categoryId ,categoryName , imgUrl , numberOfItems  , bgColor
              onClick={onClick}
         >
           <img
-            src={`http://localhost:8080/uploads/${imgUrl}`}
+            src={`https://retail-billing-software-backend.onrender.com/uploads/${imgUrl}`}
             alt={categoryName}
             className="w-[35%] h-[90%] md:w-[30%]  md:h-[40%] lg:w-[30%] lg:h-[70%] cursor-pointer shrink-0 rounded object-cover"
           />

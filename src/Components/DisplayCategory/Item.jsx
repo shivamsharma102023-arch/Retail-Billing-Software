@@ -22,7 +22,7 @@ const {addToCart} = useContext(AppContext);
   return (
      <div className=" shrink-0 p-1 w-[40%] h-[80%] md:w-[30%]  md:h-[80%] lg:w-[25%] rounded lg:h-[80%] items-center justify-evenly border-1 flex gap-1"  style={{ backgroundColor: itemBg || "#2C3335" }}>
                         <img
-            src={`http://localhost:8080/uploads/${itemImage}`}
+            src={`https://retail-billing-software-backend.onrender.com/uploads/${itemImage}`}
             alt={itemName}
             className="w-[35%] h-[80%] md:w-[30%]  md:h-[70%] lg:w-[30%] lg:h-[70%] cursor-pointer shrink-0 rounded object-cover"
           />

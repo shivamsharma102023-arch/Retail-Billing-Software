@@ -1,6 +1,6 @@
   import axios from "axios";
 
-  const BASE_URL = "http://localhost:8080/orders";
+  const BASE_URL = "https://retail-billing-software-backend.onrender.com/orders";
 
   const getAuthHeaders = () => ({
     Authorization: `Bearer ${localStorage.getItem("jwt")}`,

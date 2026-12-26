@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:8080/categories";
+const BASE_URL = "https://retail-billing-software-backend.onrender.com";
 
 const getAuthHeaders = () => ({
     Authorization: `Bearer ${localStorage.getItem("jwt")}`
@@ -77,6 +77,6 @@ export const deleteCategory = async (categoryId) => {
 };
 
 export const countItems = async (categoryId) => {
-    return await axios.get(`http://localhost:8080/admin/items/category/${categoryId}/count`,
+    return await axios.get(`https://retail-billing-software-backend.onrender.com/admin/items/category/${categoryId}/count`,
         { headers: getAuthHeaders()})
 };

@@ -99,7 +99,7 @@ useEffect(() => {
                                 {/* Category Image */}
                                 {category.image ? (
                                     <img
-                                        src={`http://localhost:8080/uploads/${category.image}`}
+                                        src={`https://retail-billing-software-backend.onrender.com/uploads/${category.image}`}
                                         alt={category.name}
                                         className="rounded object-cover"
                                         style={{

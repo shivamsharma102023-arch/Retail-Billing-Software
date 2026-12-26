@@ -77,7 +77,7 @@ const ItemList = () => {
                                 {/* Category Image */}
                                 {item.image ? (
                                     <img
-                                        src={`http://localhost:8080/uploads/${item.image}`}
+                                        src={`https://retail-billing-software-backend.onrender.com/uploads/${item.image}`}
                                         alt={item.name}
                                         className="rounded object-cover"
                                         style={{
