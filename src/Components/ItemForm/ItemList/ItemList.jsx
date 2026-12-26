@@ -55,10 +55,10 @@ const ItemList = () => {
                     </span>
 
                 </div>
-       <div className="lg:h-[70vh] h-[30vh] lg:w-[70vh] w-[70vh]  p-2  overflow-y-auto overflow-x-hidden">
+       <div className="lg:h-[70vh] h-[30vh] lg:w-[70vh] w-[60vh]  p-2  overflow-y-auto overflow-x-hidden">
 
                 {/* Search */}
-               
+                
 
                 {/* Category List */}
                 <div>
@@ -68,7 +68,7 @@ const ItemList = () => {
                         <div
                            key={item.itemId}
                          style={{ backgroundColor: item.bgColor || "#2C3335" }}
-                      className="w-[90vh]  h-[75px]  items-center p-2  rounded-xl mb-2 border-white border-2 flex justify-between gap-4"
+                      className="w-full  h-[75px]  items-center p-2  rounded-xl mb-2 border-white border-2 flex justify-between gap-4"
                         >
 
                             {/* Left side */}
